@@ -38,7 +38,7 @@ jobs:
         with:
           submodules: "true"
 
-      - uses: ruby/setup-ruby@v1.336.0
+      - uses: ruby/setup-ruby@v1.346.0
         with:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
@@ -68,7 +68,7 @@ jobs:
         with:
           submodules: "true"
 
-      - uses: ruby/setup-ruby@v1.336.0
+      - uses: ruby/setup-ruby@v1.346.0
         with:
           ruby-version: ruby
           bundler-cache: true
