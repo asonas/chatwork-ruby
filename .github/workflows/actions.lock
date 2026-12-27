@@ -5,13 +5,13 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/release_gem.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.351.0'
+        - 'ruby/setup-ruby@v1.353.0'
         - 'rubygems/release-gem@v1.5.0'
         - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'coverallsapp/github-action@master'
-        - 'ruby/setup-ruby@v1.351.0'
+        - 'ruby/setup-ruby@v1.353.0'
     '.github/workflows/verify-actions-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -25,9 +25,9 @@ dependencies:
         commit: 'sha1-09b709cf6a16e30b0808ba050c7a6e8a5ef13f8d'
         owner_id: 16691566
         repo_id: 200696780
-    'ruby/setup-ruby@v1.351.0':
-        ref: 'v1.351.0'
-        commit: 'sha1-c04864c8440636611d91260c6d4f607989d5d39e'
+    'ruby/setup-ruby@v1.353.0':
+        ref: 'v1.353.0'
+        commit: 'sha1-34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b'
         owner_id: 210414
         repo_id: 231208785
     'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
